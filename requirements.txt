@@ -1,12 +1,9 @@
-tensorflow-intel==2.20.0
-tensorboard==2.20.0
-pandas
-numpy
+tensorflow==2.17.0
+pandas 
+numpy 
 scikit-learn
+tensorboard
 matplotlib
 streamlit
 scikeras
-rich==14.1.0
-pygments==2.19.2
-markdown-it-py==4.0.0
-mdurl==0.1.2
+
